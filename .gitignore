@@ -1,0 +1,7 @@
+*
+!.gitignore
+!.github/
+!.github/workflows/
+!.github/workflows/build-windows.yml
+!程序文件夹/
+!程序文件夹/**
